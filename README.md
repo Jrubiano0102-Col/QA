@@ -5,9 +5,8 @@
 ## Integrantes y aportes
 | Nombre | Aporte |
 |---|---|
-| [Integrante 1] | [aporte real] |
-| [Integrante 2] | [aporte real] |
-| [Integrante 3] | [aporte real] |
+| JOSEPH RUBIANO |
+
 
 **Repositorio:** [https://github.com/Jrubiano0102-Col/QA]  
 **Video:** []
