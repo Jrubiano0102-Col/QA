@@ -1,0 +1,10 @@
+ESEIT | Laboratorio de productos
+1. Descomprime el ZIP. Instala Node.js 20 o superior (https://nodejs.org/).
+2. Abre la carpeta Recursos en VS Code y abre una terminal integrada.
+3. Ejecuta node api.cjs y deja la terminal abierta. No requiere npm install.
+4. Abre http://127.0.0.1:3035/productos en el navegador. Debe aparecer Cuaderno.
+5. Usa Postman de escritorio. Para k6 abre otra terminal en el mismo equipo.
+6. Ctrl+C detiene el servicio. Al reiniciar se recupera el estado inicial.
+Si aparece EADDRINUSE, comprueba si ya abriste la API en otra terminal.
+Si aparece MODULE_NOT_FOUND, verifica que api.cjs esté en la carpeta abierta.
+Consulta el contrato de la página 3 del enunciado. Usa únicamente datos ficticios.

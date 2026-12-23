@@ -1,0 +1,10 @@
+{
+ "name": "Local",
+ "values": [
+  {
+   "key": "baseUrl",
+   "value": "http://127.0.0.1:3035",
+   "enabled": true
+  }
+ ]
+}

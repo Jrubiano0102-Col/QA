@@ -1,0 +1,11 @@
+{
+  "name": "qa-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ver": "playwright test --headed --workers=1",
+    "reporte": "playwright show-report reporte-html"
+  },
+  "devDependencies": { "@playwright/test": "1.66.1" }
+}

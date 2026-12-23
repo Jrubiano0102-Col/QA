@@ -1,0 +1,63 @@
+newman
+
+ESEIT QA - API Productos
+
+→ API-01 GET listar productos
+  GET http://127.0.0.1:3035/productos [200 OK, 222B, 23ms]
+  ✓  Codigo 200
+  ✓  Tiempo menor a 500 ms
+  ✓  Respuesta JSON
+  ✓  Es un arreglo de productos
+
+→ API-02 POST crear producto
+  POST http://127.0.0.1:3035/productos [201 Created, 225B, 4ms]
+  ✓  Codigo 201
+  ✓  Tiempo menor a 500 ms
+  ✓  Respuesta JSON
+  ✓  Estructura del producto
+  ✓  Contenido correcto
+
+→ API-03 GET consultar creado
+  GET http://127.0.0.1:3035/productos/2 [200 OK, 220B, 2ms]
+  ✓  Codigo 200
+  ✓  Tiempo menor a 500 ms
+  ✓  Respuesta JSON
+  ✓  Estructura del producto
+  ✓  Contenido correcto
+  ✓  El ID se conserva
+
+→ API-04 PUT actualizar
+  PUT http://127.0.0.1:3035/productos/2 [200 OK, 228B, 2ms]
+  ✓  Codigo 200
+  ✓  Tiempo menor a 500 ms
+  ✓  Respuesta JSON
+  ✓  Estructura del producto
+  ✓  Contenido correcto
+  ✓  El ID se conserva
+
+→ API-05 DELETE eliminar
+  DELETE http://127.0.0.1:3035/productos/2 [200 OK, 193B, 2ms]
+  ✓  Codigo 200
+  ✓  Tiempo menor a 500 ms
+  ✓  Respuesta JSON
+  ✓  Estructura y contenido
+
+┌─────────────────────────┬─────────────────┬─────────────────┐
+│                         │        executed │          failed │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              iterations │               1 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│                requests │               5 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│            test-scripts │               5 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│      prerequest-scripts │               0 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              assertions │              25 │               0 │
+├─────────────────────────┴─────────────────┴─────────────────┤
+│ total run duration: 121ms                                   │
+├─────────────────────────────────────────────────────────────┤
+│ total data received: 193B (approx)                          │
+├─────────────────────────────────────────────────────────────┤
+│ average response time: 6ms [min: 2ms, max: 23ms, s.d.: 8ms] │
+└─────────────────────────────────────────────────────────────┘

@@ -1,0 +1,3 @@
+Guardar aqui las capturas tomadas en saucedemo.com: MAN-01.png ... MAN-10.png (con fecha/hora visible),
+una captura del resumen de Postman y de las salidas de k6. Las de los hallazgos (H-01.png ... H-05.png)
+van en 03_Hallazgos/evidencias.
