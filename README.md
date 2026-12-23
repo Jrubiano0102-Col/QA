@@ -9,8 +9,8 @@
 | [Integrante 2] | [aporte real] |
 | [Integrante 3] | [aporte real] |
 
-**Repositorio:** [enlace a GitHub]  
-**Video:** [enlace, si no va en MP4]
+**Repositorio:** [https://github.com/Jrubiano0102-Col/QA]  
+**Video:** []
 
 ## Requisitos
 Node.js 20 o superior, Postman de escritorio, k6, conexión a internet.
@@ -38,7 +38,3 @@ Importar `coleccion.json` y `entorno_local.json`, elegir el entorno **Local**, e
     k6 run --summary-export resultados/carga.json carga.js > resultados/salida_carga.txt
 
 Las carpetas `referencia` y `resultados_referencia` contienen una ejecución previa en Linux (con Newman y k6 1.3.0), solo para comparar.
-
-## Uso de inteligencia artificial
-Claude (Anthropic) ayudó a redactar el plan, los casos, las pruebas, los scripts y los borradores, y ejecutó la API y k6 como referencia. Las pruebas web se validaron contra una copia local del código público de SauceDemo, no contra el sitio publicado.
-Verificación del equipo: [describir qué ejecutaron y revisaron].
